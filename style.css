@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+
+
+
+}
+
+.tabla{
+    width: 50%;
+    border-collapse: collapse;
+    padding: 100px;
+    background-color: goldenrod;
+
+}
+
+.Formulario{
+    width: 30%;
+    padding: 100px;
+    background-color: rgb(234, 231, 223);
+
+}
+
+.registro{
+
+    padding: 30px;
+    background-color: rgb(243, 243, 243);
+}
+
+.fila{
+
+    padding: 30px;
+    background-color: rgb(243, 243, 243);
+}
